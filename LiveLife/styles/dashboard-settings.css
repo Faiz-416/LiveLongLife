@@ -1,0 +1,294 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    height: 40em;
+    background-color: #121212;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+    width: 73em;
+    padding-right: 30px;
+    color: black;
+    background-color: #4846461F;
+    border-radius: 28px;
+    box-shadow: 0 4px 4px 2px #00000040;
+    align-items: center;
+    margin-top: 2em;
+}
+
+.logo {
+    margin-left: 1.9em;
+    font-family: "Manrope";
+    color: #ffffff;
+    font-size: 1em;
+    font-weight: 100;
+    cursor: pointer;
+}
+
+.logo a {
+    margin-left: 1.9em;
+    font-family: "Manrope";
+    color: #ffffff;
+    font-size: 1em;
+    font-weight: 100;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+
+.nav-list ul {
+    display: flex;
+    list-style: none;
+    width: 25em;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 111px;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: #ffffff;
+    font-family: "Poppins";
+    font-size: 1.3em;
+    font-weight: 200;
+}
+
+.nav-list a:hover{
+    color: #808080;
+}
+
+.dashboard {
+    width: 74.8em;
+    height: 555px;
+    display: flex;
+    flex-direction: row;
+    margin-top: 15px;
+}
+
+.dash-menu {
+    height: 550px;
+    width: 262px;
+    background-color: #4846461F;
+    border-radius: 34px;
+    box-shadow: 0 4px 4px 3px #00000040;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menu-profile {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 122px;
+    width: 250px;
+}
+
+.profile-photo img {
+    object-fit: cover;
+    height: 75px;
+    width: 75px;
+    border-radius: 100%;
+}
+
+.menu-profile p {
+    font-family: "Poppins";
+    margin-top: 3px;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 300;
+}
+
+.main-menu {
+    height: 379px;
+    width: 231px;
+    background-color: #2A2A2AAB;
+    border-radius: 26px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.main-menu a{
+    text-decoration: none;
+}
+
+.main-menu button {
+    cursor: pointer;
+    height: 67px;
+    width: 187px;
+    background-color: #181818;
+    border: none;
+    border-radius: 16px;
+    font-family: "Poppins";
+    font-weight: 300;
+    font-size: 20px;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    padding-left: 15px;
+    transition: all ease 0.3s;
+}
+
+#active {
+    cursor: pointer;
+    height: 67px;
+    width: 187px;
+    background-color: #121212;
+    border: none;
+    border-radius: 16px;
+    font-family: "Poppins";
+    font-weight: 300;
+    font-size: 20px;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    padding-left: 15px;
+    transition: all ease 0.3s;
+}
+
+.main-menu button:hover{
+    background-color: #121212;
+}
+
+
+.main-menu button img {
+    margin-right: 10px;
+}
+
+.dash-content {
+    box-shadow: 0 4px 4px 3px #00000040;
+    margin-left: 15px;
+    height: 550px;
+    border-radius: 34px;
+    width: 919px;
+    background-color: #4846461F;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.content-text {
+    width: 793px;
+    height: 75px;
+}
+
+.content-text h1 {
+    font-family: "Manrope";
+    color: #ffffff;
+    font-size: 35px;
+    padding: 12px 0 0 0;
+    width: 171px;
+}
+
+.content-settings {
+    height: 433px;
+    width: 793px;
+    background-color: #242424;
+    box-shadow: 0 2px 2px 3px #00000040;
+    display: flex;
+    border-radius: 16px;
+}
+
+.profile-edit {
+    margin-left: 2em;
+    height: 379px;
+    margin-top: 1.6em;
+    box-shadow: 0 2px 2px 3px #00000040;
+    width: 231px;
+    background-color: #2A2A2AAB;
+    border-radius: 26px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.profile-edit img {
+    object-fit: cover;
+    margin-top: 1em;
+    height: 103px;
+    width: 103px;
+    border-radius: 100%;
+}
+
+.profile-edit input {
+    cursor: pointer;
+    height: 53px;
+    width: 164px;
+    background-color: #181818;
+    border: none;
+    border-radius: 16px;
+    font-family: "Poppins";
+    font-weight: 300;
+    font-size: 18px;
+    color: #ffffff;
+    display: flex;
+}
+
+#edit-photo {
+    font-family: "Poppins";
+    font-weight: 300;
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.main-settings {
+    width: 27em;
+    height: 379px;
+    margin: auto;
+    /* margin-top: 0; */
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    gap: 5px;
+}
+
+label {
+    color: #ffffff;
+    font-family: "Poppins";
+}
+
+form input {
+    height: 50px;
+    background-color: #181818B8;
+    border: none;
+    border-radius: 5px;
+    font-family: 'Poppins';
+    font-size: 17px;
+    padding-left: 10px;
+    outline: none;
+    color: #ffffff;
+}
+
+#save-btn {
+    margin-top: 13px;
+    cursor: pointer;
+    background-color: #181818;
+    border: none;
+    height: 39px;
+    width: 143px;
+    color: #ffffff;
+    font-family: "Poppins";
+    font-size: 15px;
+    border-radius: 12px;
+}

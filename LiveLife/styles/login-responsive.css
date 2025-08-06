@@ -1,0 +1,83 @@
+@media (max-width: 1536px) {}
+
+
+@media (max-width:1280px) {}
+
+
+@media (max-width: 1024px) {}
+
+
+@media (max-width: 768px) {}
+
+
+@media (max-width: 640px) {}
+
+
+@media (max-width: 475px) {
+    body {
+        width: 459px;
+    }
+
+    .page {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 27em;
+        height: 55em;
+    }
+
+    .navbar {
+        width: 23em;
+    }
+
+    .nav-list {
+        display: none;
+    }
+
+    .buttons {
+        display: none;
+    }
+
+    .login {
+        width: 368px;
+        flex-direction: column-reverse;
+        margin-top: 2em;
+        height: 41em;
+        justify-content: start;
+    }
+
+    .login-left {
+        height: 29em;
+        margin-top: 1em;
+        margin-left: 1.5em;
+        width: 20em;
+        border-radius: 18px;
+        overflow: hidden;
+    }
+
+    .login-right {
+        border-radius: 18px;
+        height: 10.5em;
+        overflow: hidden;
+    }
+
+    .login-right h1 {
+        margin: 0;
+        font-size: 35px;
+    }
+
+    .login-right p {
+        padding: 0;
+        margin: 0;
+    }
+
+    .login-right-signup-btn {
+        width: 10em;
+    }
+
+    .login-right-signup-btn input {
+        margin: 10px;
+        width: 7em;
+        font-size: 18px;
+    }
+}
